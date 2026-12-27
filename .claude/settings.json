@@ -1,0 +1,41 @@
+{
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": false,
+    "superpowers@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": false,
+    "commit-commands@claude-plugins-official": true,
+    "context7@context7-marketplace": true,
+    "mempalace@mempalace": false,
+    "ponytail@ponytail": false,
+    "playwright@claude-plugins-official": false,
+    "mattpocock-skills@claude-plugins-official": false,
+    "frontend-design@claude-plugins-official": false
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "context7-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "upstash/context7"
+      }
+    },
+    "mempalace": {
+      "source": {
+        "source": "github",
+        "repo": "MemPalace/mempalace"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  }
+}
